@@ -1,0 +1,35 @@
+{
+  "version": 1,
+  "hooks": {
+    "sessionStart": [
+      {
+        "command": "./hooks/save-chat.py session-start"
+      }
+    ],
+    "beforeSubmitPrompt": [
+      {
+        "command": "./hooks/save-chat.py user"
+      }
+    ],
+    "afterAgentResponse": [
+      {
+        "command": "./hooks/save-chat.py assistant"
+      }
+    ],
+    "afterAgentThought": [
+      {
+        "command": "./hooks/save-chat.py thought"
+      }
+    ],
+    "stop": [
+      {
+        "command": "./hooks/save-chat.py stop"
+      }
+    ],
+    "sessionEnd": [
+      {
+        "command": "./hooks/save-chat.py session-end"
+      }
+    ]
+  }
+}
